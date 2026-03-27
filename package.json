@@ -1,0 +1,31 @@
+{
+  "name": "mastra_cyberscienceevents",
+  "version": "1.0.0",
+  "description": "Mastra workflow for managing scientific conferences (CyberScience Events)",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/index.ts",
+    "dev": "tsx src/index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Humanites-Numeriques-Universite-Paris-8/mastra_CyberScienceEvents.git"
+  },
+  "keywords": ["mastra", "workflow", "conference", "scientific"],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Humanites-Numeriques-Universite-Paris-8/mastra_CyberScienceEvents/issues"
+  },
+  "homepage": "https://github.com/Humanites-Numeriques-Universite-Paris-8/mastra_CyberScienceEvents#readme",
+  "dependencies": {
+    "@mastra/core": "^1.17.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
